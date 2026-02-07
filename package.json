@@ -1,0 +1,14 @@
+{
+  "name": "asim",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm run start:analytics\" \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:analytics": "cd asim-analytics && python main.py",
+    "start:backend": "cd asim-backend && node App.js",
+    "start:frontend": "cd asim-dashboard && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
